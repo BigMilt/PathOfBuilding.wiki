@@ -30,7 +30,7 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 <ul>
 <li>In-game</li>
 <li>The <a href="https://www.pathofexile.com/trade">trade website.</a></li>
-<li><a href="import-items-window">Import items window</a></li>
+<li><a href="https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab#import-items-window">Import items window</a></li>
 </ul>
 
 <br>
