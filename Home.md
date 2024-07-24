@@ -18,11 +18,11 @@ Use the sidebar to navigate to your desired page.
 - [ ] UI Descriptions
 - [ ] Functions available (Search, multiple trees)
 ## Skills Tab
-- [ ] Description of function of the tab
-- [ ] UI Descriptions
-- [ ] Skill sets
-- [ ] Socket groups
-- [ ] Sorts, default configs for gems
+- [x] Description of function of the tab
+- [x] UI Descriptions
+- [x] Skill sets
+- [x] Socket groups
+- [x] Sorts, default configs for gems
 
 ## Configuration Tab
 - [ ] Explain the function of the tab
