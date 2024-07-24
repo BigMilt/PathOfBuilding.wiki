@@ -8,6 +8,8 @@
 - ## [Importing Items](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab#Importing-items)
 - ## [Crafting Items](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab#Crafting-items)
 - ## [Trade for Items](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab#Trade-for-items)
+# [Configuration Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Configuration-Tab)
+# [Calcs Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Calcs-Tab)
 # [Party Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Party-Tab)
 # [Timeless Jewels](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels)
 # [Loadouts](https://github.com/BigMilt/PathOfBuilding/wiki/Loadouts)
