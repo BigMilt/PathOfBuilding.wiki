@@ -43,7 +43,6 @@ This page contains information about all keyboard shortcuts which are currently 
 
 <details open>
 <summary> <h1> Passive Tree Shortcuts </h1> </summary>  
-<h2> Passive Tree Shortcuts </h2>
 
 | Shortcut	| Description
 |-----------|------------
@@ -58,7 +57,6 @@ This page contains information about all keyboard shortcuts which are currently 
 
 <details open>
 <summary> <h1> Developer Mode Shortcuts </h1> </summary>  
-<h2> Developer Mode Shortcuts </h2>
 <i>Note: these shortcuts are only available when Developer Mode is enabled.</i> 
 
 
