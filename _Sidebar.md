@@ -1,5 +1,6 @@
 # [Home](https://github.com/BigMilt/PathOfBuilding/wiki)
 
+# [Tree Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Tree-Tab)
 # [Skills Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Skills-Tab)
 # [Items Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab)
 # [Party Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Party-Tab)
