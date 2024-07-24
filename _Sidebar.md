@@ -3,6 +3,7 @@
 # [Tree Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Tree-Tab)
 # [Skills Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Skills-Tab)
 # [Items Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab)
+- ## [Equipping Items](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab#equipping-items)
 - ## [Adding Items](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab#adding-items)
 # [Party Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Party-Tab)
 # [Timeless Jewels](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels)
