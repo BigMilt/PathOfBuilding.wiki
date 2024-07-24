@@ -43,20 +43,25 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 <p>Select the 'Add to Build' option at the top of the Item Editor to add the item to your build.</p>
 </details>
 <br>
-<h3>Import Items Window</h3>
+<details open><summary><h2>Import Items Window</h2></summary>
 <p>The Import items window is located just below the All items window.</p>
 <p>This window has two modes, <i>"Import from: Rare Templates"</i> and <i>"Import from: Uniques"</i>. You can switch between these two modes using the drop down menu at the top of the Import items window</p>
-<p>The search bar in the Import items window can be used to search based on the filter selected in the dropdown menu to the right of the search bar</p>
-<p>Filters at the top of the Import items window can be used to filter items, filter properties for each mode are explained below.</p>
 <b>Import from: Rare Templates</b>
 <p>When <i>Import from: Rare Templates</i> is selected the Import items window will contain many templates for rare equipment.</p>
+<p>This is useful when you are wanting to quickly outfit a build with equipment and includes templates such as: <i>Physical/Elemental Weapons, Resistance Rings, and +3 Bow</i></p>
+<b>Import from: Uniques</b>
+<p>When <i>Import from: Uniques</i> is selected the Import items window will contain all unique items.</p>
+<br>
+<b>Searching and Filtering</b>
+<p>The search bar in the Import items window can be used to search based on the filter selected in the dropdown menu to the right of the search bar. 
+<p>Filters at the top of the Import items window can be used to filter items, filter properties for each mode are explained below.</p>
+
 <p><i>Available filters in Rare Templates mode</i>
 <ul>
 <li>Slot (Which equipment slots the item can be equipped to, e.g. Weapon 1)</li>
 <li>Type (The type of the item, e.g. One Handed Axe)</li>
 </ul>
-<b>Import from: Uniques</b>
-<p>When <i>Import from: Uniques</i> is selected the Import items window will contain all unique items.</p>
+
 <p><i>Available filters in Uniques mode</i>
 <ul>
 <li>Slot (Which equipment slots the item can be equipped to, e.g. Weapon 1)</li>
@@ -66,7 +71,8 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 <li>Requirements (Show items that can be used based on a filter, e.g. Current level)</li>
 <li>Source (Where the item comes from, e.g. Boss Item)</li>
 </ul>
-
+</details>
+<br>
 <details open><summary><h2>Creating Custom Items</h2></summary>
 <p>You can also craft your own items from bases using the "Craft item..." button on the top or create completely customisable items using the "Create custom..." option</p>
 </details>
