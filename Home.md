@@ -27,10 +27,7 @@ Use the sidebar to navigate to your desired page.
 ## Home
 - [ ] Add some clearer description of what info can be found here
 - [ ] Set up homepage navigation better
-## Import Export Tab
-- [ ] Description of function of the tab
-- [ ] Character Import
-- [ ] Build Sharing
+
 ## Tree Tab
 - [ ] Description of function of the tab
 - [ ] UI Descriptions
