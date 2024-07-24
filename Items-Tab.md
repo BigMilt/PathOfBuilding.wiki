@@ -2,6 +2,7 @@
 <p><b>The Items Tab in Path of Building allows you to plan out the gear you will use for your character.</b></p>
 <p>In the Items Tab you can view all of the gear slots for your character (e.g. weapons, body armour, and boots) and import or create items.</p>
 <p>To access the Items Tab, click on the "Items" button located at the top-left of the screen.</p><br>
+<h2>Navigation</h2>
 <p>There are four primary sections in the Items Tab: </p>
 <ul>
 <li><a href=#Equipping-Items>Equipped items</a></li>
