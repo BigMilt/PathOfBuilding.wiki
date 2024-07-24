@@ -54,14 +54,23 @@ This page contains information about all keyboard shortcuts which are currently 
 </details>
 
 <details open>
-<summary> <h1> Developer Mode Shortcuts </h1> </summary>  
-<i>Note: these shortcuts are only available when Developer Mode is enabled.</i> 
-
+<summary><h1>Developer Use</h1></summary>  
+<details open>
+<summary><h2>General Shortcuts</h2></summary>
 
 | Shortcut	| Description
 |-----------:|------------
 | `Ctrl`+<tt>`</tt>	| Toggle console (console supports most standard editing shortcuts)
 | `Pause`	| Toggle profiling 
+
+</details>
+<details open>
+<summary><h2>Developer Mode Shortcuts</h2></summary>
+<i>Note: these shortcuts are only available when Developer Mode is enabled.</i> 
+
+
+| Shortcut	| Description
+|-----------:|------------
 | `Ctrl` (hold)	| Rebuild mod cache (during start/restart)
 | `Ctrl`+`Shift`	| Allow tree download
 | `Alt`	| Show advanced mod breakdown/parsing
