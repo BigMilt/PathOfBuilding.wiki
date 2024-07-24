@@ -74,8 +74,33 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 </details>
 </details>
 
+<details open><summary><h2>Crafting Items</h2></summary>
+<b>You can craft your own items from bases using the "Craft item..." button in the top-right of the Items tab.</b>
+<p>When you select the Craft item option you will be presented with a dialog, in this dialog you will be able to begin crafting your own item.</p>
+<p>There are four fields you can configure in this dialog:</p>
+<ul>
+<li><b>Rarity</b> - The rarity of the crafted item (Normal, Magic, Rare, Unique, Relic).</li>
+<li><b>Name</b> - The name which will be given to the crafted item.</li>
+<li><b>Type</b> - The type of the crafted item, e.g. One Handed Axe.</li>
+<li><b>Base</b> - The base of the crafted item, e.g. Onyx Amulet.</li>
+</ul>
+<p>When you select Create in this dialog, the Item editor will open with the item you have configured for crafting. Here you can select and configure the item using the provided controls.</p>
+<p><b>Configurable options include (where applicable to the item):</b></p>
+<ul>
+<li>Influence(s)</li>
+<li>Corruptions</li>
+<li>Implicit Modifiers</li>
+<li>Explicit Modifiers</li>
+<li>Anoint(s)</li>
+<li>Quality (Including Catalyst)</li>
+<li>Modifier Values</li>
+</ul>
+<p>Once you have tweaked the item to your satisfaction you can select the 'Add to build' button at the top of the Item editor to add it to the current build's item list (visible in the All items window).</p>
+</details>
 <details open><summary><h2>Creating Custom Items</h2></summary>
-<p>You can also craft your own items from bases using the "Craft item..." button on the top or create completely customisable items using the "Create custom..." option</p>
+<b>You can also create completely custom items using the "Create custom..." option</b>
+
+</details>
 
 </details>
 
