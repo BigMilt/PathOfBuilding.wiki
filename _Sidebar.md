@@ -19,6 +19,8 @@
 - ## [Passive Tree Shortcuts](https://github.com/BigMilt/PathOfBuilding/wiki/Hotkeys#-passive-tree-shortcuts-)
 - ## [Developer Use Shortcuts](https://github.com/BigMilt/PathOfBuilding/wiki/Hotkeys#developer-use)
 # [Other Features](https://github.com/BigMilt/PathOfBuilding/wiki/Other-Features)
+- ## [Notes Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Other-Features#-notes-tab)
+- ## [Colours](https://github.com/BigMilt/PathOfBuilding/wiki/Other-Features#-colours)
 # [FAQ](https://github.com/BigMilt/PathOfBuilding/wiki/FAQ)
 
 
