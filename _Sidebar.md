@@ -38,7 +38,7 @@
 - [Developer Use Shortcuts](https://github.com/BigMilt/PathOfBuilding/wiki/Hotkeys#developer-use)
 ### [Other Features](https://github.com/BigMilt/PathOfBuilding/wiki/Other-Features)
 - [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Other-Features#Overview)
-- [Colours](https://github.com/BigMilt/PathOfBuilding/wiki/Other-Features#-colour-formatting)
+- [Colour Formatting](https://github.com/BigMilt/PathOfBuilding/wiki/Other-Features#colour-formatting)
 - [Notes Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Other-Features#-notes-tab)
 ### [FAQ](https://github.com/BigMilt/PathOfBuilding/wiki/FAQ)
 
