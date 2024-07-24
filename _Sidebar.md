@@ -21,6 +21,8 @@
 - [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Calcs-Tab#Overview)
 ### [Party Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Party-Tab)
 - [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Party-Tab#Overview)
+- [Importing Builds](https://github.com/BigMilt/PathOfBuilding/wiki/Party-Tab#Importing-builds)
+- [Effects](https://github.com/BigMilt/PathOfBuilding/wiki/Party-Tab#Effects)
 ### [Timeless Jewels](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels)
 - [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels#Overview)
 ### [Loadouts](https://github.com/BigMilt/PathOfBuilding/wiki/Loadouts)
