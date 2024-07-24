@@ -17,7 +17,7 @@
 </ul>
 <hr>
 <details open><summary><h1>Equipping Items</h1></summary>
-<p>To equip an item to a slot, click on the arrow button on the right side of the slot. This will bring up a list of all the items which can be equipped in that slot, a full list of all items in your build is available in the "All items" window to the right of the equipped items section. Items you would like to share between builds can be added to and accessed in the "Shared items" window.</p>
+<p>To equip an item to a slot, click on the arrow button on the right side of the slot. This will bring up a list of all the items which can be equipped in that slot, a full list of all items in your build is available in the "All items" window to the right of the equipped items section. Items you would like to share between builds can be added to and accessed in the "Shared items" window. Item sets can be shared between all of your builds by adding them to the shared item sets list on the right-hand side of the manage item sets menu.</p>
 <h2>Item Sets</h2>
 <p><b>At the top of the Equipped items section you will see a drop-down menu allowing you to switch between different item sets.</b></p>
 <p>An Item set is a stored configuration of items within a build, these are useful for planning gear at different stages in the progression of a build. You can edit the item sets in your build by selecting the 'Manage' button to the right of the item set drop-down menu. In the menu which appears you can create, rename, edit, copy, and delete item sets.</p>
