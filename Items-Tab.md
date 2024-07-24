@@ -109,8 +109,9 @@
 <b>You can also create completely custom items using the "Create custom..." button in the top-right of the Items tab.</b>
 <p>When you select this button a text-entry dialog will appear allowing you to enter code for an item. At the top-left of this dialog the rarity selection drop-down (as seen in the Craft item dialog) is available.</p>
 <p>If you would like to learn about the formatting used in this dialog it is recommended that you select the 'Edit' button at the top of the Item editor while modifying an existing item.</p>
-<hr>
+
 </details>
+<hr>
 <details open><summary><h1>Trade For Items</h1></summary>
 <p><b>Below the Item set drop-down menu you will find a button labeled 'Trade for these items', clicking this button will open a menu where you can generate trade site search links for items in each slot based on the selected criteria.</b></p>
 
