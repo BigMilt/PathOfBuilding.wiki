@@ -12,7 +12,5 @@ This page contains instructions relating to and descriptions of the features ins
 |----------------	|---------------	|---------------	|---------------------	|--------------	|-------------	|--------------------	|---------	|
 
 
-<button name="button" onclick="http://www.google.com">Click me</button>
-
 
 
