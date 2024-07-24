@@ -7,7 +7,7 @@ This page contains information about all keyboard shortcuts which are currently 
 
 
 | Shortcut	| Description
-|-----------|------------
+|-----------:|------------
 | `Ctrl`+`1`	| Go to tree tab
 | `Ctrl`+`2`	| Go to skills tab
 | `Ctrl`+`3`	| Go to items tab
@@ -45,7 +45,7 @@ This page contains information about all keyboard shortcuts which are currently 
 <summary> <h1> Passive Tree Shortcuts </h1> </summary>  
 
 | Shortcut	| Description
-|-----------|------------
+|-----------:|------------
 | `Ctrl` (hold)	| Suppress tooltips
 | `P`	| Toggle node power
 | `Ctrl`+`D`	| Toggle stat <u>d</u>iff display
@@ -61,7 +61,7 @@ This page contains information about all keyboard shortcuts which are currently 
 
 
 | Shortcut	| Description
-|-----------|------------
+|-----------:|------------
 | `Ctrl`+<tt>`</tt>	| Toggle console (console supports most standard editing shortcuts)
 | `Pause`	| Toggle profiling 
 | `Ctrl` (hold)	| Rebuild mod cache (during start/restart)
