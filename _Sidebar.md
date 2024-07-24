@@ -1,5 +1,6 @@
 # [Home](https://github.com/BigMilt/PathOfBuilding/wiki)
 
+# [Import/Export Build Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Import-Export-Tab)
 # [Tree Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Tree-Tab)
 # [Skills Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Skills-Tab)
 # [Items Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab)
