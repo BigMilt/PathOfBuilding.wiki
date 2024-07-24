@@ -1,4 +1,4 @@
-# [Home](https://github.com/BigMilt/PathOfBuilding/wiki)
+<a href="https://github.com/BigMilt/PathOfBuilding/wiki"><h1>Home</h1></a>
 
 # [Tree Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Tree-Tab)
 # [Skills Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Skills-Tab)
