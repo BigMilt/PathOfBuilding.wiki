@@ -2,11 +2,8 @@
 # Path of Building - Help
 
 **Welcome to the Path of Building wiki!**
-
 This page contains instructions relating to and descriptions of the features inside Path of Building.
-
 ***
-### FAQ
 ### Skills Tab
 ### Items Tab
 ### Party Tab
@@ -14,6 +11,7 @@ This page contains instructions relating to and descriptions of the features ins
 ### Loadouts
 ### Hotkeys
 ### Other Features
+### FAQ
 
 
 
