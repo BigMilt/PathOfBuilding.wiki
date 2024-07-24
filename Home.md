@@ -20,8 +20,13 @@ Use the sidebar to navigate to your desired page.
 <details closed><summary>FAQ</summary></details>
 
 <details><summary><h1>To Do</h1></summary>
+
+## Sidebar
+- [ ] Add section links as they are made
+
 ## Home
 - [ ] Add some clearer description of what info can be found here
+- [ ] Set up homepage navigation better
 ## Import Export Tab
 - [ ] Description of function of the tab
 - [ ] Character Import
