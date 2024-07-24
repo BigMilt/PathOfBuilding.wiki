@@ -14,14 +14,14 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 <li>Create custom item</li>
 <li>Trade for items</li>
 </ul>
-<code style="color : Blue">text</code>
+
 <details open><summary><h1>Equipping Items</h1></summary>
 <p>To equip an item to a slot, click on the arrow button on the right side of the slot. This will bring up a list of all the items which can be equipped in that slot, a full list of all items in your build is available in the "All items" window to the right of the equipped items section.
 <p>You will notice that when you hover over an item, its stats will be displayed just like they are in-game.</p>
 <h2>Stat Difference Display</h2>
 <p>Much like other interfaces in Path of Building, the stats displayed when you hover over an item will also show the differences equipping that item would make to your overall character stats.</p>
 <p>In the event that an item can be equipped in multiple slots (such as a ring or a jewel) the stat differences display will show stat differences for each slot the item can be equipped in.</p>
-<p>The hotkey to toggle the stat difference display is <b>Ctrl+D</b>.
+<p>The hotkey to toggle the stat difference display is <code><b>Ctrl+D</b></code>.
 </details>
 
 <details open><summary><h1>Adding Items</h1></summary>
@@ -30,12 +30,12 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 
 <br>
 <h3>Copying Items</h3>
-<p><b>From In Game: </b>To copy an item from the game, simply hover over the item and hit <b>Ctrl+C</b> on your keyboard.</P>
+<p><b>From In Game: </b>To copy an item from the game, simply hover over the item and hit <code><b>Ctrl+C</b></code> on your keyboard.</P>
 <p><b>From Trade Site: </b>To copy an item from the trade website, press the 'Copy Item' button in the bottom left of the search result.</p>
 
 
 <h3>Pasting Items</h3>
-<p>Once you have copied the item to your clipboard, simply press <b>Ctrl+V</b> on your keyboard in the Items tab will display the Item Editor.</p>
+<p>Once you have copied the item to your clipboard, simply press <code><b>Ctrl+V</b></code> on your keyboard in the Items tab will display the Item Editor.</p>
 <p>In the Item Editor you can modify aspects of the item such as sockets, enchantments, influences, and corruption. </p>
 <p>Select the 'Add to Build' option at the top of the Item Editor to add the item to your build.</p>
 </details>
