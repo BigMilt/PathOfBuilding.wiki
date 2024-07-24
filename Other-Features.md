@@ -2,7 +2,7 @@
 <p><b>There are a number of other features available in Path of Building, these are described below.</b></p>
 
 <h2>Colour Formatting</h2>
-<p><b>Adding ^ and then a number or hex code before text will change the colour of the text, eg ^^77 will make the following text white until the next colour marker is set.</b></p>
+<p><b>Adding ^ and then a number or hex code before text will change the colour of the text, eg ^7 will make the following text white until the next colour marker is set.</b></p>
 <p>Common Path of Building colour codes are provided at the top of the Notes tab. These are shown in the table below.</p>
 
 
