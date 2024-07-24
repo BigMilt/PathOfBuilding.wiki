@@ -18,7 +18,7 @@
 <h2>Effects</h2>
 <p>The Party tab does not add the auras, curses or links into the skills tab. They do however show up on the Calcs tab under "Aura and Buff skills" and "Curses and Debuffs" respectively. Other effects added are also shown, such as physical damage reduction applied by an aurabot with the Guardian node.</p>
 
-<h2>Notes:</h2>
+<h2>Notes</h2>
 <ul>
 <li><i>Curses and Links are always replaced if a new import has a curse or link</i></li>
 <li><i>Auras with the highest effect will take priority</i></li>
