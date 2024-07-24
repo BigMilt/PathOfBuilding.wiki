@@ -41,7 +41,7 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 <p>Once you have copied the item to your clipboard, simply press <code><b>Ctrl</code>+<code>V</b></code> on your keyboard in the Items tab will display the Item Editor.</p>
 <p>In the Item Editor you can modify aspects of the item such as sockets, enchantments, influences, and corruption. </p>
 <p>Select the 'Add to Build' option at the top of the Item Editor to add the item to your build.</p>
-</details>
+
 <br>
 <details open><summary><h2>Import Items Window</h2></summary>
 <p>The Import items window is located just below the All items window.</p>
@@ -56,26 +56,27 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 <p>The search bar in the Import items window can be used to search based on the filter selected in the dropdown menu to the right of the search bar. 
 <p>Filters at the top of the Import items window can be used to filter items, filter properties for each mode are explained below.</p>
 
-<p><i>Available filters in Rare Templates mode</i>
-<ul>
-<li>Slot (Which equipment slots the item can be equipped to, e.g. Weapon 1)</li>
-<li>Type (The type of the item, e.g. One Handed Axe)</li>
-</ul>
 
-<p><i>Available filters in Uniques mode</i>
-<ul>
-<li>Slot (Which equipment slots the item can be equipped to, e.g. Weapon 1)</li>
-<li>Type (The type of the item, e.g. One Handed Axe)</li>
-<li>Sort by (Sort the list of uniques based on a stat, e.g. Full DPS.)</li>
-<li>League (The league the item was introduced in, e.g. Affliction)</li>
-<li>Requirements (Show items that can be used based on a filter, e.g. Current level)</li>
-<li>Source (Where the item comes from, e.g. Boss Item)</li>
-</ul>
+
+<details open>
+<summary><b>Import Items Window Filters<b></summary>
+
+| Filter       | Filter Description                                                | Available for Rare Templates | Available for Uniques |
+| ------------ | ----------------------------------------------------------------- | :--------------: | :-------: |
+| Slot         | Which equipment slots the item can be equipped to, e.g. Weapon 1  | Yes            | Yes     |
+| Type         | The type of the item, e.g. One Handed Axe                         | Yes            | Yes     |
+| Sort By      | Sort the list of uniques based on a stat, e.g. Full DPS.          | No             | Yes     |
+| League       | The league the item was introduced in, e.g. Affliction            | No             | Yes     |
+| Requirements | Show items that can be used based on a filter, e.g. Current level | No             | Yes     |
+| Source       | Where the item comes from, e.g. Boss Item                         | No             | Yes     |
+
 </details>
-<br>
+</details>
+</details>
+
 <details open><summary><h2>Creating Custom Items</h2></summary>
 <p>You can also craft your own items from bases using the "Craft item..." button on the top or create completely customisable items using the "Create custom..." option</p>
-</details>
+
 </details>
 
 
