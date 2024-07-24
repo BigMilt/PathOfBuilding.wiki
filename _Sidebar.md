@@ -3,7 +3,7 @@
 # [Skills Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Skills-Tab)
 # [Items Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab)
 # [Party Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Party-Tab)
-# [Timeless Jewels](https://github.com/BigMilt/PathOfBuilding/wiki/TimelessJewels)
+# [Timeless Jewels](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels)
 # [Loadouts](https://github.com/BigMilt/PathOfBuilding/wiki/Loadouts)
 # [Hotkeys](https://github.com/BigMilt/PathOfBuilding/wiki/hotkeys)
 - ## [General Shortcuts](https://github.com/BigMilt/PathOfBuilding/wiki/Hotkeys#-general-shortcuts-)
