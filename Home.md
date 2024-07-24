@@ -6,11 +6,7 @@ This page contains instructions relating to and descriptions of the features ins
 ***
  
  
-<p style="text-align: center;">Use the links below to navigate to specific pages.</p>  
-
-| [Skills Tab]() 	| [Items Tab]() 	| [Party Tab]() 	| [Timeless Jewels]() 	| [Loadouts]() 	| [Hotkeys]() 	| [Other Features]() 	| [FAQ]() 	|
-|----------------	|---------------	|---------------	|---------------------	|--------------	|-------------	|--------------------	|---------	|
-
+Use the sidebar to navigate to your desired page.
 
 
 
