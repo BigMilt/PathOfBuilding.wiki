@@ -46,8 +46,8 @@ Use the sidebar to navigate to your desired page.
 ## Timeless Jewels
 - [x] Copy over existing timeless jewel information
 ## Loadouts
-- [ ] Explain what loadouts are and use case
-- [ ] Explain rules/how to set them up
+- [x] Explain what loadouts are and use case
+- [x] Explain rules/how to set them up
 ## Other Features
 - [ ] Notes Tab
 - [ ] Colours
