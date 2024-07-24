@@ -84,7 +84,7 @@
 <b><i>Note: If you are exporting for use in the Party Tab(LINK HERE) make sure you select the 'Export Support' checkbox before generating your Path of Building Code.</b></i>
 <br>
 <h3>Importing A Build</h3>
-<p><b>Importing a build from a Path of Building code is incredibly straightforward and takes just a few clicks.</b></p>
+<p><b>Importing a build from a Path of Building code or shortened link is incredibly straightforward and takes just a few clicks.</b></p>
 <p>Acquire the link (or code) for the build you are interested in importing in the textbox with "To import a build, enter URL or Code here" above it.</p>
 <p>Next, provided the link or code is valid simply select whether you would like to import to the current build or a new build with the drop down below the textbox, then hit the 'Import' button to import the build</p>
 
