@@ -41,7 +41,7 @@ This page contains information about all keyboard shortcuts which are currently 
 | `Ctrl`+`MWheel↓↑`	| Mouse-wheel scroll slower
 </details>
 
-<details>
+<details open>
 <summary> <h1> Passive Tree Shortcuts </h1> </summary>  
 <h2> Passive Tree Shortcuts </h2>
 
