@@ -4,7 +4,7 @@ This page contains information about all keyboard shortcuts which are currently 
 
 <details open>
 <summary> <h1> General Shortcuts </h1> </summary>  
-<h2> General Shortcuts </h2>
+
 
 | Shortcut	| Description
 |-----------|------------
