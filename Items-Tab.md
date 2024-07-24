@@ -16,16 +16,16 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 </ul>
 
 <details open><summary><h1>Equipping Items</h1></summary>
-<p>To equip an item to a slot, click on the arrow button on the right side of the slot. This will bring up a list of all the items which can be equipped in that slot, a full list of all items in your build is available in the "All items" window to the right of the equipped items section.
-<p>You will notice that when you hover over an item, its stats will be displayed just like they are in-game.</p>
+<p>To equip an item to a slot, click on the arrow button on the right side of the slot. This will bring up a list of all the items which can be equipped in that slot, a full list of all items in your build is available in the "All items" window to the right of the equipped items section. Items you would like to share between builds can be added to and accessed in the "Shared items" window.</p>
+
 <h2>Stat Difference Display</h2>
+<p>You will notice that when you hover over an item, its stats will be displayed just like they are in-game.</p>
 <p>Much like other interfaces in Path of Building, the stats displayed when you hover over an item will also show the differences equipping that item would make to your overall character stats.</p>
 <p>In the event that an item can be equipped in multiple slots (such as a ring or a jewel) the stat differences display will show stat differences for each slot the item can be equipped in.</p>
 <p>The hotkey to toggle the stat difference display is <code><b>Ctrl</code>+<code>D</b></code>.
 </details>
 
-<details open><summary><h1>Adding Items</h1></summary>
-<details open><summary><h2>Importing Items</h2></summary>
+<details open><summary><h1>Importing Items</h1></summary>
 <b>Items can be imported to Path of Building from three primary sources:</b>
 <ul>
 <li>In-game</li>
@@ -34,16 +34,16 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 </ul>
 
 <br>
-<h3>Copying Items</h3>
+<h2>Copying Items</h2>
 <p><b>From In Game: </b>To copy an item from the game, simply hover over the item and hit <code><b>Ctrl</code>+<code>C</b></code> on your keyboard.</P>
 <p><b>From Trade Site: </b>To copy an item from the trade website, press the 'Copy Item' button in the bottom left of the search result.</p>
-<h3>Pasting Items</h3>
+<h2>Pasting Items</h2>
 <p>Once you have copied the item to your clipboard, simply press <code><b>Ctrl</code>+<code>V</b></code> on your keyboard in the Items tab will display the Item Editor.</p>
 <p>In the Item Editor you can modify aspects of the item such as sockets, enchantments, influences, and corruption. </p>
 <p>Select the 'Add to Build' option at the top of the Item Editor to add the item to your build.</p>
 
 <br>
-<details open><summary><h2>Import Items Window</h2></summary>
+<h2>Import Items Window</h2>
 <p>The Import items window is located just below the All items window.</p>
 <p>This window has two modes, <i>"Import from: Rare Templates"</i> and <i>"Import from: Uniques"</i>. You can switch between these two modes using the drop down menu at the top of the Import items window</p>
 <b>Import from: Rare Templates</b>
@@ -52,14 +52,14 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 <b>Import from: Uniques</b>
 <p>When <i>Import from: Uniques</i> is selected the Import items window will contain all unique items.</p>
 <br>
-<b>Searching and Filtering</b>
+<h2>Searching and Filtering</h2>
 <p>The search bar in the Import items window can be used to search based on the filter selected in the dropdown menu to the right of the search bar. 
 <p>Filters at the top of the Import items window can be used to filter items, filter properties for each mode are explained below.</p>
 
 
 
 <details open>
-<summary><b>Import Items Window Filters<b></summary>
+<summary><h3>Import Items Window Filters</h3></summary>
 
 | Filter       | Filter Description                                                | Available for Rare Templates | Available for Uniques |
 | ------------ | ----------------------------------------------------------------- | :--------------: | :-------: |
@@ -72,9 +72,9 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 
 </details>
 </details>
-</details>
 
-<details open><summary><h2>Crafting Items</h2></summary>
+
+<details open><summary><h1>Crafting Items</h1></summary>
 <b>You can craft your own items from bases using the "Craft item..." button in the top-right of the Items tab.</b>
 <p>When you select the Craft item option you will be presented with a dialog, in this dialog you will be able to begin crafting your own item.</p>
 <p>There are four fields you can configure in this dialog:</p>
@@ -85,6 +85,7 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 <li><b>Base</b> - The base of the crafted item, e.g. Onyx Amulet.</li>
 </ul>
 <p>When you select Create in this dialog, the Item editor will open with the item you have configured for crafting. Here you can select and configure the item using the provided controls.</p>
+<h2>Item Editor Configurations</h2>
 <p><b>Configurable options include (where applicable to the item):</b></p>
 <ul>
 <li>Influence(s)</li>
@@ -98,7 +99,7 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 <p>Once you have tweaked the item to your satisfaction you can select the 'Add to build' button at the top of the Item editor to add it to the current build's item list (visible in the All items window).</p>
 </details>
 
-<details open><summary><h2>Creating Custom Items</h2></summary>
+<details open><summary><h1>Creating Custom Items</h1></summary>
 <b>You can also create completely custom items using the "Create custom..." button in the top-right of the Items tab.</b>
 <p>When you select this button a text-entry dialog will appear allowing you to enter code for an item. At the top-left of this dialog the rarity selection drop-down (as seen in the Craft item dialog) is available.</p>
 <p>If you would like to learn about the formatting used in this dialog it is recommended that you select the 'Edit' button at the top of the Item editor while modifying an existing item.</p>
