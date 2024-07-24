@@ -112,7 +112,48 @@
 <hr>
 </details>
 <details open><summary><h1>Trade For Items</h1></summary>
-Above the
+<p><b>Below the Item set drop-down menu you will find a button labeled 'Trade for these items', clicking this button will open a menu where you can generate trade site search links for items in each slot based on the selected criteria.</b></p>
+<p>Configuration options for this menu include:</p>
+<ul>
+<li><b>Session Mode</b></li>
+<ul>
+<li><details><summary>Session Mode</summary><ul><li>Sign in with your POESESSID, allowing you to search/compare and import items without leaving Path of Building.</li></ul></li>
+<li><details><summary>No Session Mode</summary><ul><li>Doesn't require POESESSID, have to manually search/compare and import items by visiting the trade site.</li></ul></li>
+</ul>
+<li><b>Realm</b>
+<ul>
+<li>PC</li>
+<li>Xbox</li>
+<li>PS4</li>
+</ul>
+<li><b>League</b></li>
+<ul>
+<li>Challenge League</li>
+<li>Hardcore Challenge League</li>
+<li>Standard</li>
+<li>Hardcore</li>
+<li>Ruthless</li>
+<li>Hardcore Ruthless</li>
+</ul>
+<li><b>Include Enchants</b></li>
+<ul><li>Yes or No</li></ul>
+<li><b>Sort by</b></li>
+<ul>
+<li>(Highest) Stat Value</li>
+<ul><li>Sort from highest to lowest Stat Value change of equipping item</li></ul>
+<li>Stat Value / Price</li>
+<ul><li>Sorts from highest to lowest Stat Value per currency</li></ul>
+<li>(Lowest) Price</li>
+<ul><li>Sorts from lowest to highest price of retrieved items</li></ul>
+<li>(Highest) Weighted Sum</li>
+<ul><li>Displays the order retrieved from trade</li></ul>
+</ul>
+<li><b>Pages to fetch</b></li>
+<ul><li>Number of trade site pages to search, between 1 and 10</li></ul>
+<li><b>Adjust search weights</b></li>
+<ul><li>Sorts the weights by the stats selected multiplied by a value.</li></ul>
+</ul>
+
 </details>
 </details>
 
