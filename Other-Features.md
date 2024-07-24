@@ -22,6 +22,16 @@
 | Chaos        | ^_xD02090 | #D02090 | ![Chaos](https://github.com/user-attachments/assets/b3f33134-4e15-4623-b9b7-22960884e0d1)     |
 | Default      | ^_7       | #fffffff| ![Default](https://github.com/user-attachments/assets/197283ab-3b06-4043-b306-def23e308e25)     |
 
+<p>Custom colours can be used in any text field that supports colour formatting, to do so simply get the hex code of the colour and prepend it with "^_x" . e.g.</p>
+
+```
+^_xbfb8ff Coloured Text
+```
+
+Would produce: 
+
+![colouredText](https://github.com/user-attachments/assets/315f6391-b49b-4e6f-afaf-4a27884fc626)
+
 
 
 <h2>Notes Tab</h2>
