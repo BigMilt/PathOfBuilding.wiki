@@ -4,7 +4,7 @@
 
 <details open><summary><h2>Adding Items</h2></summary>
 <details open><summary><h3>Importing Items</h3></summary>
-<b>Items can be imported to Path of Building from both the game itself or the <a href="https://www.pathofexile.com/trade">trade website</a></b>
+<b>Items can be imported to Path of Building from both the game itself or the <a href="https://www.pathofexile.com/trade">trade website.</a></b>
 <br>
 <h4>Copying Items</h4>
 <p>To copy an item from the game, simply hover over the item and hit <b>Ctrl+C</b> on your keyboard.</P>
