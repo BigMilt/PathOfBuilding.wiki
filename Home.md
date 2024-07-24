@@ -42,7 +42,7 @@ Use the sidebar to navigate to your desired page.
 - - [ ] Stat sources
 
 ## Party Tab
-- [ ] Copy over existing Party Tab information
+- [x] Copy over existing Party Tab information
 ## Timeless Jewels
 - [ ] Copy over existing timeless jewel information
 ## Loadouts
