@@ -1,15 +1,15 @@
 # [Home](https://github.com/BigMilt/PathOfBuilding/wiki)
 
-# Skills Tab
-# Items Tab
-# Party Tab
-# Timeless Jewels
-# Loadouts
+# [Skills Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Skills-Tab)
+# [Items Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab)
+# [Party Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Party-Tab)
+# [Timeless Jewels](https://github.com/BigMilt/PathOfBuilding/wiki/TimelessJewels)
+# [Loadouts](https://github.com/BigMilt/PathOfBuilding/wiki/Loadouts)
 # [Hotkeys](https://github.com/BigMilt/PathOfBuilding/wiki/hotkeys)
 - ## [General Shortcuts](https://github.com/BigMilt/PathOfBuilding/wiki/Hotkeys#-general-shortcuts-)
 - ## [Passive Tree Shortcuts](https://github.com/BigMilt/PathOfBuilding/wiki/Hotkeys#-passive-tree-shortcuts-)
 - ## [Developer Mode Shortcuts](https://github.com/BigMilt/PathOfBuilding/wiki/Hotkeys#-developer-mode-shortcuts-)
-# Other Features
-# FAQ
+# [Other Features](https://github.com/BigMilt/PathOfBuilding/wiki/Other-Features)
+# [FAQ](https://github.com/BigMilt/PathOfBuilding/wiki/FAQ)
 
 
