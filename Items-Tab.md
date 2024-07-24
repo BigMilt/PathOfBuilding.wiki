@@ -13,7 +13,7 @@
 <ul>
 <li><a href=#Crafting-Items>Craft item</a></li>
 <li><a href=#Creating-Custom-Items>Create custom item</a></li>
-<li>Trade for items</li>
+<li><a href=#Trade-For-Items>Trade for items</a></li>
 </ul>
 <hr>
 <details open><summary><h1>Equipping Items</h1></summary>
@@ -107,7 +107,9 @@
 <p>If you would like to learn about the formatting used in this dialog it is recommended that you select the 'Edit' button at the top of the Item editor while modifying an existing item.</p>
 
 </details>
+<details open><summary><h1>Trade For Items</h1></summary>
 
+</details>
 </details>
 
 
