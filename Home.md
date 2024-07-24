@@ -2,7 +2,7 @@
 # Path of Building - Help
 
 **Welcome to the Path of Building wiki!**
-This page contains instructions relating to and descriptions of the features inside Path of Building.
+\nThis page contains instructions relating to and descriptions of the features inside Path of Building.
 ***
 ### Skills Tab
 ### Items Tab
