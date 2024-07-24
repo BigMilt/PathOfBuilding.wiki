@@ -15,7 +15,7 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 <li><a href=#Creating-Custom-Items>Create custom item</a></li>
 <li>Trade for items</li>
 </ul>
-
+***
 <details open><summary><h1>Equipping Items</h1></summary>
 <p>To equip an item to a slot, click on the arrow button on the right side of the slot. This will bring up a list of all the items which can be equipped in that slot, a full list of all items in your build is available in the "All items" window to the right of the equipped items section. Items you would like to share between builds can be added to and accessed in the "Shared items" window.</p>
 
