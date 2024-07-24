@@ -1,4 +1,4 @@
-## ![my Company Logo Alt text](https://avatars.githubusercontent.com/u/60926656?s=48&v=4) Help
+# Home
 
 # Skills Tab
 # Items Tab
