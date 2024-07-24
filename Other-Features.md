@@ -20,7 +20,7 @@
 | Intelligence | ^_x7070FF | #7070FF | ![Intelligence](https://github.com/user-attachments/assets/ae3218f3-2368-4566-9f67-20988d588f3b)     |
 | Unique       | ^_xAF6025 | #AF6025 | ![Unique](https://github.com/user-attachments/assets/92d44f77-72fb-4f48-b1ec-3f8296f6e16b)     |
 | Chaos        | ^_xD02090 | #D02090 | ![Chaos](https://github.com/user-attachments/assets/b3f33134-4e15-4623-b9b7-22960884e0d1)     |
-| Default      | ^_7       | #7       | ![Default](https://github.com/user-attachments/assets/197283ab-3b06-4043-b306-def23e308e25)     |
+| Default      | ^_7       | #fffffff| ![Default](https://github.com/user-attachments/assets/197283ab-3b06-4043-b306-def23e308e25)     |
 
 
 
