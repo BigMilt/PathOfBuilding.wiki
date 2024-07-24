@@ -44,7 +44,7 @@ Use the sidebar to navigate to your desired page.
 ## Party Tab
 - [x] Copy over existing Party Tab information
 ## Timeless Jewels
-- [ ] Copy over existing timeless jewel information
+- [x] Copy over existing timeless jewel information
 ## Loadouts
 - [ ] Explain what loadouts are and use case
 - [ ] Explain rules/how to set them up
