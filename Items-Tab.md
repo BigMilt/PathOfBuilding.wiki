@@ -17,6 +17,11 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 
 <details open><summary><h1>Equipping Items</h1></summary>
 <p>To equip an item to a slot, click on the arrow button on the right side of the slot. This will bring up a list of all the items which can be equipped in that slot, a full list of all items in your build is available in the "All items" window to the right of the equipped items section.
+<p>You will notice that when you hover over an item, its stats will be displayed just like they are in-game.</p>
+<h2>Stat Difference Display</h2>
+<p>Much like other interfaces in Path of Building, the stats displayed when you hover over an item will also show the differences equipping that item would make to your overall character stats.</p>
+<p>In the event that an item can be equipped in multiple slots (such as a ring or a jewel) the stat differences display will show stat differences for each slot the item can be equipped in.</p>
+<p>The hotkey to toggle the stat difference display is <b>Ctrl+D</b>.
 </details>
 
 <details open><summary><h1>Adding Items</h1></summary>
