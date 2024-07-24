@@ -1,5 +1,3 @@
-# Hotkeys
-
 This page contains information about all keyboard shortcuts which are currently available in Path of Building.
 
 <details open>
