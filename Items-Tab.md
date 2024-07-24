@@ -1,6 +1,23 @@
-<b>The <i>Items Tab</i> in Path of Building allows you to plan out the gear you will use for your character.</b>
-<p>In the Items Tab you can view all of the gear slots for your character, such as your weapon, body armour, and boots.</p>
-<p>To access the Items Tab, click on the "Items" tab located at the top-left of the screen.</p>
+<b>The Items Tab in Path of Building allows you to plan out the gear you will use for your character.</b>
+<p>In the Items Tab you can view all of the gear slots for your character (e.g. weapons, body armour, and boots) and import or create items.
+To access the Items Tab, click on the "Items" button located at the top-left of the screen.</p><br>
+<p>There are four primary sections in the Items Tab: </p>
+<ul>
+<li><a href=#Equipping-Items>Equipped items</a></li>
+<li><a href=#Equipping-Items>All items</a></li>
+<li><a href=#Importing-Items>Import items</a></li>
+<li>Shared items</li>
+</ul>
+<p>Other functions available in the Items tab include: </p>
+<ul>
+<li>Craft item</li>
+<li>Create custom item</li>
+<li>Trade for items</li>
+</ul>
+
+<details open><summary><h1>Equipping Items</h1></summary>
+<p>To equip an item to a slot, click on the arrow button on the right side of the slot. This will bring up a list of all the items which can be equipped in that slot, a full list of all items in your build is available in the "All items" window to the right of the equipped items section.
+</details>
 
 <details open><summary><h1>Adding Items</h1></summary>
 <details open><summary><h2>Importing Items</h2></summary>
