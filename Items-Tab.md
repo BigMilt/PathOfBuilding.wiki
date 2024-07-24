@@ -113,7 +113,8 @@
 </details>
 <details open><summary><h1>Trade For Items</h1></summary>
 <p><b>Below the Item set drop-down menu you will find a button labeled 'Trade for these items', clicking this button will open a menu where you can generate trade site search links for items in each slot based on the selected criteria.</b></p>
-<p>Configuration options for this menu include:</p>
+
+<h2>Configuration options for this menu include:</h2>
 <ul>
 <li><b>Session Mode</b></li>
 <ul>
