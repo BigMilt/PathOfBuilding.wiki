@@ -6,12 +6,12 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 <li><a href=#Equipping-Items>Equipped items</a></li>
 <li><a href=#Equipping-Items>All items</a></li>
 <li><a href=#Importing-Items>Import items</a></li>
-<li>Shared items</li>
+<li><a href=#Equipping-Items>Shared items</a></li>
 </ul>
 <p>Other functions available in the Items tab include: </p>
 <ul>
-<li>Craft item</li>
-<li>Create custom item</li>
+<li><a href=#Crafting-Items>Craft item</a></li>
+<li><a href=#Creating-Custom-Items>Create custom item</a></li>
 <li>Trade for items</li>
 </ul>
 
