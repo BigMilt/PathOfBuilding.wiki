@@ -11,7 +11,7 @@ This page contains instructions relating to and descriptions of the features ins
 | [Skills Tab]() 	| [Items Tab]() 	| [Party Tab]() 	| [Timeless Jewels]() 	| [Loadouts]() 	| [Hotkeys]() 	| [Other Features]() 	| [FAQ]() 	|
 |----------------	|---------------	|---------------	|---------------------	|--------------	|-------------	|--------------------	|---------	|
 
-
+<button name="button" onclick="http://www.google.com">Click me</button>
 
 
 
