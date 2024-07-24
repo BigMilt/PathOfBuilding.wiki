@@ -74,7 +74,7 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 </details>
 </details>
 
-
+<hr>
 <details open><summary><h1>Crafting Items</h1></summary>
 <b>You can craft your own items from bases using the "Craft item..." button in the top-right of the Items tab.</b>
 <p>When you select the Craft item option you will be presented with a dialog, in this dialog you will be able to begin crafting your own item.</p>
@@ -100,6 +100,7 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 <p>Once you have tweaked the item to your satisfaction you can select the 'Add to build' button at the top of the Item editor to add it to the current build's item list (visible in the All items window).</p>
 </details>
 
+<hr>
 <details open><summary><h1>Creating Custom Items</h1></summary>
 <b>You can also create completely custom items using the "Create custom..." button in the top-right of the Items tab.</b>
 <p>When you select this button a text-entry dialog will appear allowing you to enter code for an item. At the top-left of this dialog the rarity selection drop-down (as seen in the Craft item dialog) is available.</p>
