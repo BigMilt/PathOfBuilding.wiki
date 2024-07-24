@@ -18,6 +18,8 @@ Use the sidebar to navigate to your desired page.
 <details closed><summary>Hotkeys</summary></details>
 <details closed><summary>Other Features</summary></details>
 <details closed><summary>FAQ</summary></details>
+
+<details><summary><h1>To Do</h1></summary>
 ## Home
 - [ ] Add some clearer description of what info can be found here
 ## Import Export Tab
