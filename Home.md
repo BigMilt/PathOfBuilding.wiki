@@ -49,8 +49,8 @@ Use the sidebar to navigate to your desired page.
 - [x] Explain what loadouts are and use case
 - [x] Explain rules/how to set them up
 ## Other Features
-- [ ] Notes Tab
-- [ ] Colours
+- [x] Notes Tab
+- [x] Colour Formatting
 
 ## FAQ
 - [ ] Get some Frequently Asked Questions and answer them.
