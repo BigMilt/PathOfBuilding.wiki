@@ -2,6 +2,8 @@
 
 ### [Import/Export Build Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Import-Export-Tab)
 - [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Import-Export-Tab#Overview)
+- [Character Import Window](https://github.com/BigMilt/PathOfBuilding/wiki/Import-Export-Tab#character-import-window)
+- [Build Sharing Window](https://github.com/BigMilt/PathOfBuilding/wiki/Import-Export-Tab#build-sharing-window)
 ### [Tree Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Tree-Tab)
 - [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Tree-Tab#Overview)
 ### [Skills Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Skills-Tab)
