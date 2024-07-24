@@ -25,7 +25,7 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 <p>In the event that an item can be equipped in multiple slots (such as a ring or a jewel) the stat differences display will show stat differences for each slot the item can be equipped in.</p>
 <p>The hotkey to toggle the stat difference display is <code><b>Ctrl</code>+<code>D</b></code>.
 </details>
-
+<hr>
 <details open><summary><h1>Importing Items</h1></summary>
 <b>Items can be imported to Path of Building from three primary sources:</b>
 <ul>
