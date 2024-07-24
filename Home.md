@@ -5,19 +5,19 @@
 This wiki contains instructions relating to and descriptions of the features inside Path of Building.  
 Use the sidebar to navigate to your desired page.
 ***
-<details closed><summary>Home</summary>
-<details closed><summary>Import/Export Build Tab</summary>
-<details closed><summary>Tree Tab</summary>
-<details closed><summary>Skills Tab</summary>
-<details closed><summary>Items Tab</summary>
-<details closed><summary>Configuration Tab</summary>
-<details closed><summary>Calcs Tab</summary>
-<details closed><summary>Party Tab</summary>
-<details closed><summary>Timeless Jewels</summary>
-<details closed><summary>Loadouts</summary>
-<details closed><summary>Hotkeys</summary>
-<details closed><summary>Other Features</summary>
-<details closed><summary>FAQ</summary>
+<details closed><summary>Home</summary></details>
+<details closed><summary>Import/Export Build Tab</summary></details>
+<details closed><summary>Tree Tab</summary></details>
+<details closed><summary>Skills Tab</summary></details>
+<details closed><summary>Items Tab</summary></details>
+<details closed><summary>Configuration Tab</summary></details>
+<details closed><summary>Calcs Tab</summary></details>
+<details closed><summary>Party Tab</summary></details>
+<details closed><summary>Timeless Jewels</summary></details>
+<details closed><summary>Loadouts</summary></details>
+<details closed><summary>Hotkeys</summary></details>
+<details closed><summary>Other Features</summary></details>
+<details closed><summary>FAQ</summary></details>
 ## Home
 - [ ] Add some clearer description of what info can be found here
 ## Import Export Tab
