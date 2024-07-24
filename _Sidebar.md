@@ -6,7 +6,7 @@
 
 [Timeless Jewels](https://github.com/BigMilt/PathOfBuilding/wiki/)  
 [Loadouts](https://github.com/BigMilt/PathOfBuilding/wiki/)  
-[Hotkeys](https://github.com/BigMilt/PathOfBuilding/wiki/)  
+[Hotkeys](https://github.com/BigMilt/PathOfBuilding/wiki/Hotkeys)  
 [Other Features](https://github.com/BigMilt/PathOfBuilding/wiki/)  
 
 [FAQ](https://github.com/BigMilt/PathOfBuilding/wiki/)  
