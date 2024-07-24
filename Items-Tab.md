@@ -97,8 +97,11 @@ To access the Items Tab, click on the "Items" button located at the top-left of 
 </ul>
 <p>Once you have tweaked the item to your satisfaction you can select the 'Add to build' button at the top of the Item editor to add it to the current build's item list (visible in the All items window).</p>
 </details>
+
 <details open><summary><h2>Creating Custom Items</h2></summary>
-<b>You can also create completely custom items using the "Create custom..." option</b>
+<b>You can also create completely custom items using the "Create custom..." button in the top-right of the Items tab.</b>
+<p>When you select this button a text-entry dialog will appear allowing you to enter code for an item. At the top-left of this dialog the rarity selection drop-down (as seen in the Craft item dialog) is available.</p>
+<p>If you would like to learn about the formatting used in this dialog it is recommended that you select the 'Edit' button at the top of the Item editor while modifying an existing item.</p>
 
 </details>
 
