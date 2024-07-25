@@ -26,7 +26,7 @@ Use the links below or the sidebar to navigate to your desired page.
 
 ## General
 - [ ] Convert back to MD as much as possible
-- - [ ] Home
+- - [X] Home
 - - [ ] FAQ
 - - [ ] Hotkeys
 - - [ ] Import/Export
@@ -38,9 +38,6 @@ Use the links below or the sidebar to navigate to your desired page.
 - - [ ] Timeless
 - - [X] Tree
 
-
-## Sidebar
-- [ ] Add section links as they are made
 
 ## Configuration Tab
 - [ ] Explain the function of the tab
