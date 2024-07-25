@@ -5,19 +5,54 @@
 This wiki contains instructions relating to and descriptions of the features inside Path of Building.  
 Use the sidebar to navigate to your desired page.
 ***
-<details closed><summary>Home</summary></details>
-<details closed><summary>Import/Export Build Tab</summary></details>
-<details closed><summary>Tree Tab</summary></details>
-<details closed><summary>Skills Tab</summary></details>
-<details closed><summary>Items Tab</summary></details>
-<details closed><summary>Configuration Tab</summary></details>
-<details closed><summary>Calcs Tab</summary></details>
-<details closed><summary>Party Tab</summary></details>
-<details closed><summary>Timeless Jewels</summary></details>
-<details closed><summary>Loadouts</summary></details>
-<details closed><summary>Hotkeys</summary></details>
-<details closed><summary>Other Features</summary></details>
-<details closed><summary>FAQ</summary></details>
+### [Home](https://github.com/BigMilt/PathOfBuilding/wiki)
+
+### [Import/Export Build Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Import-Export-Tab)
+- [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Import-Export-Tab#Overview)
+- [Character Import Window](https://github.com/BigMilt/PathOfBuilding/wiki/Import-Export-Tab#character-import-window)
+- [Build Sharing Window](https://github.com/BigMilt/PathOfBuilding/wiki/Import-Export-Tab#build-sharing-window)
+### [Tree Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Tree-Tab)
+- [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Tree-Tab#Overview)
+### [Skills Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Skills-Tab)
+- [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Skills-Tab#Overview)
+- [Socket Groups](https://github.com/BigMilt/PathOfBuilding/wiki/Skills-Tab#socket-groups)
+- [Skill Sets](https://github.com/BigMilt/PathOfBuilding/wiki/Skills-Tab#skill-sets)
+- [Gem Options](https://github.com/BigMilt/PathOfBuilding/wiki/Skills-Tab#gem-options)
+### [Items Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab)
+- [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab#Overview)
+- [Equipping Items](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab#equipping-items)
+- [Importing Items](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab#Importing-items)
+- [Crafting Items](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab#Crafting-items)
+- [Trade for Items](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab#Trade-for-items)
+### [Configuration Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Configuration-Tab)
+- [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Configuration-Tab#Overview)
+### [Calcs Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Calcs-Tab)
+- [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Calcs-Tab#Overview)
+### [Party Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Party-Tab)
+- [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Party-Tab#Overview)
+- [Importing Builds](https://github.com/BigMilt/PathOfBuilding/wiki/Party-Tab#Importing-builds)
+- [Effects](https://github.com/BigMilt/PathOfBuilding/wiki/Party-Tab#Effects)
+### [Timeless Jewels](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels)
+- [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels#Overview)
+- [Find Timeless Jewel](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels#find-timeless-jewel-tool)
+- - [Configuration](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels#jewel-type-conqueror-location-filtered-nodes)
+- - [Search For Node](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels#search-for-node)
+- - [Search Results](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels#search-results)
+### [Loadouts](https://github.com/BigMilt/PathOfBuilding/wiki/Loadouts)
+- [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Loadouts#Overview)
+- [Loadout Setup](https://github.com/BigMilt/PathOfBuilding/wiki/Loadouts#loadout-setup)
+### [Hotkeys](https://github.com/BigMilt/PathOfBuilding/wiki/hotkeys)
+- [General Shortcuts](https://github.com/BigMilt/PathOfBuilding/wiki/Hotkeys#-general-shortcuts-)
+- [Passive Tree Shortcuts](https://github.com/BigMilt/PathOfBuilding/wiki/Hotkeys#-passive-tree-shortcuts-)
+- [Developer Use Shortcuts](https://github.com/BigMilt/PathOfBuilding/wiki/Hotkeys#developer-use)
+### [Other Features](https://github.com/BigMilt/PathOfBuilding/wiki/Other-Features)
+- [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Other-Features#Overview)
+- [Colour Formatting](https://github.com/BigMilt/PathOfBuilding/wiki/Other-Features#colour-formatting)
+- [Notes Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Other-Features#notes-tab)
+### [FAQ](https://github.com/BigMilt/PathOfBuilding/wiki/FAQ)
+
+
+
 
 <details><summary><h1>To Do</h1></summary>
 
