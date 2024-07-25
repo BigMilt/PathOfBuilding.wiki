@@ -10,7 +10,7 @@ The Tree tab contains several features including:
 
 **The passive tree takes up the majority of the screen in the Tree tab. The passive tree can be navigated in much the same way as the in-game passive tree.**  
 
-A full list of Passive Tree shortcuts are viewable on the [Hotkeys page](https://github.com/BigMilt/PathOfBuilding/wiki/Hotkeys#-passive-tree-shortcuts-)
+A full list of Passive Tree shortcuts are viewable on the [Hotkeys page](Hotkeys#-passive-tree-shortcuts-)
 
 ### Allocating nodes
 
@@ -57,4 +57,4 @@ The Node Power function can be toggled with the shortcut `P` or using the checkb
 When a stat other than Offense/Defense is used to search, a Power Report can be generated using the 'Show Power Report' button. The Power Report showcases the stat differences, amount of required points, and the stat differences per required point.
 
 ## Find Timeless Jewel
-For more information on this function go to [Timeless Jewels](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels)
+For more information on this function go to [Timeless Jewels](Timeless-Jewels#Find-Timeless-Jewel)
