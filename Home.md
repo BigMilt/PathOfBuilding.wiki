@@ -6,7 +6,7 @@ This wiki contains instructions relating to and descriptions of the features ins
 Use the links below or the sidebar to navigate to your desired page.
 ***
 
-### [Import/Export Build Tab](wiki/Import-Export-Tab)
+### [Import/Export Build Tab](/Import-Export-Tab)
 ### [Tree Tab](wiki/Tree-Tab)
 ### [Skills Tab](wiki/Skills-Tab)
 ### [Items Tab](wiki/Items-Tab)
