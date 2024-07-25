@@ -36,20 +36,11 @@ Use the links below or the sidebar to navigate to your desired page.
 - - [ ] Party
 - - [ ] Skills
 - - [ ] Timeless
-- - [ ] Tree
+- - [X] Tree
 
 
 ## Sidebar
 - [ ] Add section links as they are made
-
-## Home
-- [ ] Add some clearer description of what info can be found here
-- [ ] Set up homepage navigation better
-
-## Tree Tab
-- [ ] Description of function of the tab
-- [ ] UI Descriptions
-- [ ] Functions available (Search, multiple trees)
 
 ## Configuration Tab
 - [ ] Explain the function of the tab
