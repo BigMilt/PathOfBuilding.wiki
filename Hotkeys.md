@@ -1,7 +1,7 @@
 This page contains information about all keyboard shortcuts which are currently available in Path of Building.
 
-<details open>
-<summary> <h1> General Shortcuts </h1> </summary>  
+
+# General Shortcuts
 
 
 | Shortcut	| Description
@@ -37,10 +37,10 @@ This page contains information about all keyboard shortcuts which are currently 
 | `Mouse4`, `Mouse5`	| Undo/Redo path respectively (build selection menu)
 | `Shift`+`MWheel↓↑`	| Mouse-wheel scroll faster (jump to next/prev section in Help and Version History)
 | `Ctrl`+`MWheel↓↑`	| Mouse-wheel scroll slower
-</details>
 
-<details open>
-<summary> <h1> Passive Tree Shortcuts </h1> </summary>  
+
+
+# Passive Tree Shortcuts
 
 | Shortcut	| Description
 |-----------:|------------
@@ -51,22 +51,17 @@ This page contains information about all keyboard shortcuts which are currently 
 | `Ctrl`+`LMB`	| Zoom in on mouse cursor position
 | `Shift` (hold)	| "Path trace mode" (shows min nodes needed to path to mouse-overed node)
 
-</details>
 
-<details open>
-<summary><h1>Developer Use</h1></summary>  
-<details open>
-<summary><h2>General Shortcuts</h2></summary>
+# Developer Use
+## General Shortcuts
 
 | Shortcut	| Description
 |-----------:|------------
 | `Ctrl`+<tt>`</tt>	| Toggle console (console supports most standard editing shortcuts)
 | `Pause`	| Toggle profiling 
 
-</details>
-<details open>
-<summary><h2>Developer Mode Shortcuts</h2></summary>
-<i>Note: these shortcuts are only available when Developer Mode is enabled.</i> 
+## Developer Mode Shortcuts
+_Note: these shortcuts are only available when Developer Mode is enabled._
 
 
 | Shortcut	| Description
