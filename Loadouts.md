@@ -4,7 +4,7 @@
 Loadouts can be selected from the dropdown in the top middle of the screen.
 ## Loadout Setup
 **Loadouts are automatically registered based on one of three conditions:**
-1. All four sets share the same name and colour formatting, e.g. "Leveling"
+1. All four sets share the same name and [colour formatting](Other-Features#colour-formatting), e.g. "Leveling"
    - If you have a set named "^4Leveling^7", it will not match to other sets named "Leveling"
 2. All four sets have the same alphanumeric identifier inside of braces { } at the end of the name
    - e.g. "Leveling Tree {1}", "Leveling Items {1}", "Leveling Skills {1}", "Leveling Config {1}"
