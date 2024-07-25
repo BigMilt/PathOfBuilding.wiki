@@ -6,7 +6,7 @@ This wiki contains instructions relating to and descriptions of the features ins
 Use the links below or the sidebar to navigate to your desired page.
 ***
 
-### [Import/Export Build Tab](/Import-Export-Tab)
+### [Import/Export Build Tab](wiki/Import-Export-Tab)
 ### [Tree Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Tree-Tab)
 ### [Skills Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Skills-Tab)
 ### [Items Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab)
