@@ -7,17 +7,17 @@ Use the links below or the sidebar to navigate to your desired page.
 ***
 
 ### [Import/Export Build Tab](wiki/Import-Export-Tab)
-### [Tree Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Tree-Tab)
-### [Skills Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Skills-Tab)
-### [Items Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Items-Tab)
-### [Configuration Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Configuration-Tab)
-### [Calcs Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Calcs-Tab)
-### [Party Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Party-Tab)
-### [Timeless Jewels](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels)
-### [Loadouts](https://github.com/BigMilt/PathOfBuilding/wiki/Loadouts)
-### [Hotkeys](https://github.com/BigMilt/PathOfBuilding/wiki/hotkeys)
-### [Other Features](https://github.com/BigMilt/PathOfBuilding/wiki/Other-Features)
-### [FAQ](https://github.com/BigMilt/PathOfBuilding/wiki/FAQ)
+### [Tree Tab](wiki/Tree-Tab)
+### [Skills Tab](wiki/Skills-Tab)
+### [Items Tab](wiki/Items-Tab)
+### [Configuration Tab](wiki/Configuration-Tab)
+### [Calcs Tab](wiki/Calcs-Tab)
+### [Party Tab](wiki/Party-Tab)
+### [Timeless Jewels](wiki/Timeless-Jewels)
+### [Loadouts](wiki/Loadouts)
+### [Hotkeys](wiki/hotkeys)
+### [Other Features](wiki/Other-Features)
+### [FAQ](/wiki/FAQ)
 
 
 
