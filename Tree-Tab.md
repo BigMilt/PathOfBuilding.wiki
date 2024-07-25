@@ -57,4 +57,4 @@ The Node Power function can be toggled with the shortcut `P` or using the checkb
 When a stat other than Offense/Defense is used to search, a Power Report can be generated using the 'Show Power Report' button. The Power Report showcases the stat differences, amount of required points, and the stat differences per required point.
 
 ## Find Timeless Jewel
-For more information on this function go to [Timeless Jewels](Timeless-Jewels#Find-Timeless-Jewel)
+For more information on this function go to [Timeless Jewels](Timeless-Jewels#Find-Timeless-Jewel-Tool)
