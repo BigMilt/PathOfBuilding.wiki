@@ -23,11 +23,18 @@ Use the sidebar to navigate to your desired page.
 
 ## General
 - [ ] Convert back to MD as much as possible
-- - [ ]
-- - [ ]
-- - [ ]
-- - [ ]
-- - [ ]
+- - [ ] Home
+- - [ ] FAQ
+- - [ ] Hotkeys
+- - [ ] Import/Export
+- - [ ] Items
+- - [ ] Loadouts
+- - [ ] Other
+- - [ ] Party
+- - [ ] Skills
+- - [ ] Timeless
+- - [ ] Tree
+
 
 ## Sidebar
 - [ ] Add section links as they are made
