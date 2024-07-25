@@ -1,9 +1,10 @@
-<h1>Overview</h1>
-<p><b>There are a number of other features available in Path of Building, these are described below.</b></p>
+# Overview
+**There are a number of other features available in Path of Building, these are described below.**
 
-<h2>Colour Formatting</h2>
-<p><b>Adding ^ and then a number or hex code before text will change the colour of the text, eg ^7 will make the following text white until the next colour marker is set.</b></p>
-<p>Common Path of Building colour codes are provided at the top of the Notes tab. These are shown in the table below.</p>
+## Colour Formatting
+Adding ^ and then a number or hex code before text will change the colour of the text, eg ^7 will make the following text white until the next colour marker is set.
+
+Common Path of Building colour codes are provided at the top of the Notes tab. These are shown in the table below.
 
 
 
@@ -22,7 +23,7 @@
 | Chaos        | ^_xD02090 | #D02090 | ![Chaos](https://github.com/user-attachments/assets/b3f33134-4e15-4623-b9b7-22960884e0d1)     |
 | Default      | ^_7       | #fffffff| ![Default](https://github.com/user-attachments/assets/197283ab-3b06-4043-b306-def23e308e25)     |
 
-<p>Custom colours can be used in any text field that supports colour formatting, to do so simply get the hex code of the colour and prepend it with "^_x" . e.g.</p>
+Custom colours can be used in any text field that supports colour formatting, to do so simply get the hex code of the colour and prepend it with "^_x" . e.g.
 
 ```
 ^_xbfb8ff Coloured Text
@@ -34,5 +35,7 @@ Would produce:
 
 
 
-<h2>Notes Tab</h2>
-<p><b>The Notes tab provides a space for you to take notes about various aspects of your build. This can be a great place to do things such as create a priority list of upgrades to acquire, make notes about farming strategies, or write a shopping list for your next trip to the grocery store. Colour formatting as described above is fully supported and can be helpful in making key information standout.</b></p>
+## Notes Tab
+**The Notes tab provides a space for you to take notes about various aspects of your build. **
+
+This can be a great place to do things such as create a priority list of upgrades to acquire, make notes about farming strategies, or write a shopping list for your next trip to the grocery store. Colour formatting as described above is fully supported and can be helpful in making key information standout.
