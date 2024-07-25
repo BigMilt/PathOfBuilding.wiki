@@ -10,7 +10,7 @@ The Tree tab contains several features including:
 
 **The passive tree takes up the majority of the screen in the Tree tab. The passive tree can be navigated in much the same way as the in-game passive tree.**  
 
-A full list of Passive Tree shortcuts are viewable on the [Hotkeys page](Hotkeys#-passive-tree-shortcuts-)
+A full list of Passive Tree shortcuts are viewable on the [Hotkeys page](Hotkeys#passive-tree-shortcuts)
 
 ### Allocating nodes
 
