@@ -24,21 +24,6 @@ Use the links below or the sidebar to navigate to your desired page.
 
 <details><summary><h1>To Do</h1></summary>
 
-## General
-- [ ] Convert back to MD as much as possible
-- - [X] Home
-- - [ ] FAQ
-- - [ ] Hotkeys
-- - [ ] Import/Export
-- - [ ] Items
-- - [ ] Loadouts
-- - [ ] Other
-- - [ ] Party
-- - [ ] Skills
-- - [ ] Timeless
-- - [X] Tree
-
-
 ## Configuration Tab
 - [ ] Explain the function of the tab
 - [ ] Different Configuration options
