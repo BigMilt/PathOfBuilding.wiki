@@ -1,4 +1,4 @@
-### [Home](https://github.com/BigMilt/PathOfBuilding/wiki)
+### [Home](/wiki)
 
 ### [Import/Export Build Tab](Import-Export-Tab)
 - [Overview](Import-Export-Tab#Overview)
