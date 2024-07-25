@@ -7,17 +7,17 @@ Use the links below or the sidebar to navigate to your desired page.
 ***
 
 ### [Import/Export Build Tab](Import-Export-Tab)
-### [Tree Tab](wiki/Tree-Tab)
-### [Skills Tab](wiki/Skills-Tab)
-### [Items Tab](wiki/Items-Tab)
-### [Configuration Tab](wiki/Configuration-Tab)
-### [Calcs Tab](wiki/Calcs-Tab)
-### [Party Tab](wiki/Party-Tab)
-### [Timeless Jewels](wiki/Timeless-Jewels)
-### [Loadouts](wiki/Loadouts)
-### [Hotkeys](wiki/hotkeys)
-### [Other Features](wiki/Other-Features)
-### [FAQ](/wiki/FAQ)
+### [Tree Tab](Tree-Tab)
+### [Skills Tab](Skills-Tab)
+### [Items Tab](Items-Tab)
+### [Configuration Tab](Configuration-Tab)
+### [Calcs Tab](Calcs-Tab)
+### [Party Tab](Party-Tab)
+### [Timeless Jewels](Timeless-Jewels)
+### [Loadouts](Loadouts)
+### [Hotkeys](hotkeys)
+### [Other Features](Other-Features)
+### [FAQ](FAQ)
 
 
 
