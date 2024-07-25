@@ -32,7 +32,7 @@
 - - [Search For Node](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels#search-for-node)
 - - [Search Results](https://github.com/BigMilt/PathOfBuilding/wiki/Timeless-Jewels#search-results)
 ### [Loadouts](https://github.com/BigMilt/PathOfBuilding/wiki/Loadouts)
-- [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Loadouts-Tab#Overview)
+- [Overview](https://github.com/BigMilt/PathOfBuilding/wiki/Loadouts#Overview)
 - [Loadout Setup](https://github.com/BigMilt/PathOfBuilding/wiki/Loadouts#loadout-setup)
 ### [Hotkeys](https://github.com/BigMilt/PathOfBuilding/wiki/hotkeys)
 - [General Shortcuts](https://github.com/BigMilt/PathOfBuilding/wiki/Hotkeys#-general-shortcuts-)
