@@ -26,6 +26,9 @@ Use the sidebar to navigate to your desired page.
 - - [ ]
 - - [ ]
 - - [ ]
+- - [ ]
+- - [ ]
+
 ## Sidebar
 - [ ] Add section links as they are made
 
