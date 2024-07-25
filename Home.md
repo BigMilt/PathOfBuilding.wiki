@@ -5,7 +5,6 @@
 This wiki contains instructions relating to and descriptions of the features inside Path of Building.  
 Use the sidebar to navigate to your desired page.
 ***
-### [Home](https://github.com/BigMilt/PathOfBuilding/wiki)
 
 ### [Import/Export Build Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Import-Export-Tab)
 ### [Tree Tab](https://github.com/BigMilt/PathOfBuilding/wiki/Tree-Tab)
