@@ -32,6 +32,7 @@
 - [Custom Modifiers](Configuration-Tab#Custom-Modifiers)
 ### [Calcs Tab](Calcs-Tab)
 - [Overview](Calcs-Tab#Overview)
+- [Functions](Calcs-Tab#Functions)
 ### [Party Tab](Party-Tab)
 - [Overview](Party-Tab#Overview)
 - [Importing Builds](Party-Tab#Importing-builds)
