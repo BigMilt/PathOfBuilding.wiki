@@ -1,4 +1,4 @@
-### [Home](wiki)
+### [Home](/)
 
 ### [Import/Export Build Tab](Import-Export-Tab)
 - [Overview](Import-Export-Tab#Overview)
