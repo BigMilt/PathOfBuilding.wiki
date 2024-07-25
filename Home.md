@@ -21,6 +21,11 @@ Use the sidebar to navigate to your desired page.
 
 <details><summary><h1>To Do</h1></summary>
 
+## General
+- [ ] Convert back to MD as much as possible
+- - [ ]
+- - [ ]
+- - [ ]
 ## Sidebar
 - [ ] Add section links as they are made
 
