@@ -24,17 +24,6 @@ Use the links below or the sidebar to navigate to your desired page.
 
 <details><summary><h1>To Do</h1></summary>
 
-## Configuration Tab
-- [ ] Explain the function of the tab
-- [ ] Different Configuration options
-- - [ ] General
-- - [ ] When in Combat
-- - [ ] Skill Options
-- - [ ] Map Mods and Debuffs
-- - [ ] Effective DPS
-- - [ ] Enemy Stats
-- [ ] Custom modifiers
-
 ## Calcs Tab
 - [ ] Explain the function of the tab
 - [ ] Provide some insight into how to use it including:
