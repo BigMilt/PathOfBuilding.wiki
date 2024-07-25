@@ -20,18 +20,3 @@ Use the links below or the sidebar to navigate to your desired page.
 ### [FAQ](FAQ)
 
 
-
-
-<details><summary><h1>To Do</h1></summary>
-
-## Calcs Tab
-- [ ] Explain the function of the tab
-- [ ] Provide some insight into how to use it including:
-- - [ ] Skill details at top
-- - [ ] Stat sources
-
-## FAQ
-- [ ] Get some Frequently Asked Questions and answer them.
-</details>
-
-
