@@ -15,4 +15,5 @@ Loadouts can be selected from the dropdown in the top middle of the screen.
 
 
 The "New Loadout" option allows the user to create all four sets from a single popup for convenience.
+
 The "Sync" option is a backup option to force the UI to update in case the user has changed this data behind the scenes.
